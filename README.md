@@ -12,7 +12,7 @@ This workspace follows the uploaded tutorial up to its last available transcript
 
 ## Prerequisites
 - Node.js 20+
-- npm
+- npm 
 - Docker Desktop (for Redis)
 - MongoDB Atlas URI (or local MongoDB)
 - Firebase project with Google sign-in enabled
@@ -39,3 +39,5 @@ Ports: gateway 8000, auth 8001, chat 8002, agent 8003, frontend 5173.
 - Do not commit `.env` files or Firebase service-account JSON.
 - The transcript describes additional agents (PDF/PPT/image/search), Razorpay billing, S3, Docker deployment and AWS. Those portions are not in the provided transcript segment; do not represent them as implemented.
 - Google login cannot complete until Firebase client config and Firebase Admin credentials are supplied.
+xyz
+
