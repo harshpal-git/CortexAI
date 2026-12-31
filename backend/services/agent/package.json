@@ -1,0 +1,19 @@
+{
+  "name": "cortex-agent-service",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.30",
+    "@langchain/google-genai": "^0.1.8",
+    "@langchain/langgraph": "^0.2.39",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
