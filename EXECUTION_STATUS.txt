@@ -1,0 +1,31 @@
+CORTEX AI — EXECUTION LOG
+
+Transcript file: Pasted text.txt
+Transcript total lines: 3167
+Last transcript line present: 3167
+Last timestamp present: 6:51:07 (6 hours, 51 minutes, 7 seconds)
+Last action described: Sidebar UI — add plus/new-chat button and map conversation items; adjust sidebar spacing/padding.
+
+Implemented in this generated workspace:
+- Root project structure and setup documentation
+- Docker Compose Redis service
+- Express API gateway (port 8000) with auth/chat/agent proxy routes
+- Auth service (port 8001): Firebase Admin token verification, MongoDB user upsert, Redis-backed sessions, /google, /me, /logout
+- Chat service (port 8002): MongoDB conversation model and conversation/message endpoints
+- Agent service (port 8003): LangGraph workflow with Google Gemini model call
+- React/Vite frontend: Firebase Google sign-in scaffold, Redux auth store, responsive dark workspace, new-chat/sidebar controls, agent prompt form
+
+Not verified / blocked on credentials or local machine:
+- Firebase client configuration and Admin service-account JSON
+- MongoDB Atlas URI and network access
+- Gemini API key
+- Dependency installation and live end-to-end run on the user's Mac
+- Later tutorial chapters/features not present in the transcript (PDF/PPT/image/search agents, Razorpay, S3, AWS deployment, etc.)
+
+Important distinction:
+The code files were generated in this folder. They were not installed or run on the user's Mac. This is a starter implementation aligned to the transcript, not a claim that every feature in the 6h51 video is complete.
+
+Checks completed in the available build environment:
+- Node.js syntax check passed for every backend JavaScript file (`node --check`).
+- All five package.json files parsed as valid JSON.
+- Dependencies were not installed and services were not started because real Firebase/MongoDB/Gemini credentials and a configured local runtime are still required for meaningful integration verification.
